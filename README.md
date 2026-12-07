@@ -1,5 +1,7 @@
 # Suivi de portefeuille boursier
 
+![Tableau de bord](capture.png)
+
 Une application web en Python pour suivre mes placements en bourse. J'enregistre mes achats et mes ventes, et l'application calcule la valeur du portefeuille avec les cours en direct de **Yahoo Finance**, ce que j'ai gagné ou perdu, et l'évolution dans le temps.
 
 Elle tourne en local (Streamlit) et se lance en un double-clic.
